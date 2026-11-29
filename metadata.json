@@ -1,0 +1,8 @@
+{
+  "name": "PressIndex",
+  "description": "Personal newspaper link directory and quick-access launcher for organizing and opening your favorite publications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
